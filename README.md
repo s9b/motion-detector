@@ -1,4 +1,4 @@
-# Money Motion Detector  पैसा मोशन डिटेक्टर
+# Money Motion Detector  
 
 This fun little Python application uses your webcam to detect motion and displays an animated cat meme in response. When it detects your hand and another object at the same time, it shows the "money cat" meme. Otherwise, it shows a "chilling cat" meme.
 
