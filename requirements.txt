@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pygame
+ultralytics
+seaborn
+mediapipe
+Pillow
